@@ -1,10 +1,10 @@
-# RauvenGetTargetInfo
+# GetTargetInfo
 
-RauvenGetTargetInfo is a Guild Wars 2 addon for [Nexus](https://raidcore.gg/Nexus). It reads the target you have selected and shares it with your other addons, so they can, for example, show a roleplay bio for the player you clicked.
+GetTargetInfo is a Guild Wars 2 addon for [Nexus](https://raidcore.gg/Nexus). It reads the target you have selected and shares it with your other addons, so they can, for example, show a roleplay bio for the player you clicked.
 
 > [!WARNING]
 > **This addon does not work in competitive modes, and never will.**
-> To respect ArenaNet's rules for third-party tools, it switches itself off completely in PvP (including arenas and tournaments), World vs. World (including Edge of the Mists and the WvW lobby) and any other competitive map. There it reads nothing from the game and shares nothing with other addons.
+> To respect ArenaNet's rules for third-party tools, it switches itself off completely in PvP and WvW. There it reads nothing from the game and shares nothing with other addons.
 >
 > This is a hard limit, not a setting: there is no option to turn it back on. The addon only runs on maps it knows are PvE (open world, instances, story and tutorial maps). On any map it doesn't recognise, it stays off.
 
@@ -14,8 +14,8 @@ It has no window of its own. Install it when another addon asks for it.
 
 ## Installation
 
-1. [Download RauvenGetTargetInfo.dll](https://github.com/rauven/GW2-RauvenGetTargetInfo/releases/latest/download/RauvenGetTargetInfo.dll) and put it in your `Guild Wars 2/addons/` folder.
-2. Load **RauvenGetTargetInfo** in Nexus (Ctrl+O > Addons).
+1. [Download GetTargetInfo.dll](https://github.com/rauven/GW2-RauvenGetTargetInfo/releases/latest/download/GetTargetInfo.dll) and put it in your `Guild Wars 2/addons/` folder.
+2. Load **GetTargetInfo** in Nexus (Ctrl+O > Addons).
 
 Nexus installs future updates for you. Every version is on the [releases page](https://github.com/rauven/GW2-RauvenGetTargetInfo/releases).
 
